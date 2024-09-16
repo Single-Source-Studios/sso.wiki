@@ -1,8 +1,3 @@
-# Home
-Rainier Potgieter edited this page on Sep 16, 2024
-
-***
-
 # Simple Single Sign-On
 
 ***
